@@ -1,0 +1,16 @@
+{
+  "name": "Livscykeln – produkters väg från råvara till återvinning, åk 7–9",
+  "short_name": "Livscykeln",
+  "description": "Bygg kedjan från råvara och tillverkning via användning till avfall och återvinning – och se vad varje steg betyder för miljön.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

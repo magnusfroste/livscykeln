@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Livscykeln – bygg produkters väg från råvara till återvinning, kemi åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Produkters livscykler i kemi åk 7–9: bygg kedjan från råvara och tillverkning via användning till avfall och återvinning – aluminiumburk, PET-flaska, tidning, matavfall, mobiltelefon, jeans och glas. Lgr22 KE.7-9.1.8.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Livscykeln</h1>
+    <p class="starttext">Allt vi använder har en väg: från råvara i marken, genom tillverkning, till användning och vidare till avfall eller återvinning. Bygg kedjan i rätt ordning – tryck på ett steg i lådan, så hamnar det i första tomma rutan. Tryck på en fylld ruta för att ta bort steget. Rätt ordning ger en stjärna; fel kostar inget.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, kemi. Tolv produkter i tre nivåer, en runda tar ungefär fem minuter. Fungerar med ljudet avstängt – allt står också skrivet.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, kemi åk 7–9:</strong> ”Några produkters livscykler och påverkan på miljön.” (KE.7-9.1.8, området Kemin i naturen, i samhället och i människokroppen)</p>
+      <p>Appen tränar livscykeltänkandet: råvara, tillverkning, användning, insamling, återvinning och avfall – och vad varje steg betyder för miljön. Nivå 1 bygger vägen från råvara till färdig produkt, nivå 2 vad som händer efter användning, nivå 3 hela livscykeln med miljöpåverkan. Varje steg förklaras i text och röst, och fel ordning förklaras utan att något går förlorat.</p>
+      <p id="kallor"></p>
+      <p>Rösten är förinspelad mp3, allt ritas i kod. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn. Kunskapskravet är citerat ordagrant ur Skolverket, Lgr22.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <span id="nivaKnapp" role="status" aria-label="Nuvarande nivå">Nivå 1</span>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <div id="ovrerad">
+    <div id="scen" aria-hidden="true"></div>
+    <div id="ovtext">
+      <p id="arende" aria-live="polite"></p>
+      <p id="fragText" aria-live="polite"></p>
+    </div>
+  </div>
+  <ol id="kedja" aria-label="Kedjan – steg i ordning"></ol>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="lag" aria-label="Låda med steg att lägga in"></div>
+  <div id="nastarad"><button id="nasta" type="button" hidden>Nästa</button></div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Spela igen">⟳</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
