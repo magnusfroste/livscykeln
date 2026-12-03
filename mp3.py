@@ -36,7 +36,7 @@ def synth(text):
 def main():
     lista = json.load(open(os.path.join(HERE, "stemmer.json"), encoding="utf-8"))
     lines, miss = {}, 0
-    with ThreadPoolExecutor(max_workers=10) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         for i, (text, fid) in enumerate(zip(lista, pool.map(synth, lista)), 1):
             if not fid:
                 miss += 1

@@ -27,7 +27,7 @@
     /* --- bomullst-shirt --- */
     bomull:    { kort: 'Bomull odlas',             fas: 'Råvara',      text: 'Bomull växer i fröna på bomullsplantan, som behöver mycket vatten.' },
     garn:      { kort: 'Bomullen blir garn',       fas: 'Tillverkning', text: 'Bomullen skördas, rensas och spinns till garn.' },
-    tyg:       { kort: 'Garnet vävs',              fas: 'Tillverkning', text: 'Garnet vävs till ett tyg.' },
+    tyg:       { kort: 'Garnet vävs',              fas: 'Tillverkning', text: 'Garnet vävs till ett tyg på en vävstol.' },
     tshirt:    { kort: 'Tröjan sys',               fas: 'Tillverkning', text: 'Tyget klipps och sys till en t-shirt.' },
     /* --- burk efter användning --- */
     adricks:   { kort: 'Burken dricks upp',        fas: 'Användning',   text: 'När burken är tom är den fortfarande gjord av aluminium.' },

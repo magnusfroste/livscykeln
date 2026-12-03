@@ -68,7 +68,6 @@ for (const nv of D.NIVAER) {
       ok(s && FASER.includes(s.fas), id + ': okänd fas ' + (s && s.fas));
       sedda.add(id);
       meningar.add(s.text);
-      meningar.add(D.FRASER.ratt + ' ' + s.text);
     }
   }
 }
